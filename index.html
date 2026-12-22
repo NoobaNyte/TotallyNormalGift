@@ -74,14 +74,16 @@
 		#status-title {
 			font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
 			font-weight: bold;
-			font-size: clamp(26px, 4.5vw, 40px);
+			font-size: clamp(28px, 5vw, 46px);
 			color: #ffffff;
 			letter-spacing: 0.5px;
 			text-align: center;
-			text-shadow:
-				0 3px 0 #b8292f,
-				0 6px 14px rgba(0, 0, 0, 0.22);
 			margin: 0 16px;
+			/* Consistent outer gray stroke that doesn't eat into the white fill */
+			-webkit-text-stroke: 0.22em #595959;
+			paint-order: stroke fill;
+			/* Crisp offset drop shadow matching the bottom-right look */
+			filter: drop-shadow(0.08em 0.1em 0px rgba(0, 0, 0, 0.28));
 		}
 
 		/* Christmas loading bar track */
@@ -166,7 +168,7 @@
 
 	<script src="index.js"></script>
 	<script>
-		const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":79773808,"index.wasm":32012184},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+		const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":79921760,"index.wasm":32012184},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 		const GODOT_THREADS_ENABLED = false;
 		const engine = new Engine(GODOT_CONFIG);
 
