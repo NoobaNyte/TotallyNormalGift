@@ -55,8 +55,8 @@
 		}
 
 		#status-splash {
-			width: 140px;
-			height: 140px;
+			width: 175px;
+			height: 175px;
 			object-fit: contain;
 			filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.16));
 			animation: gift-bob 2.4s ease-in-out infinite;
@@ -79,20 +79,19 @@
 			letter-spacing: 0.5px;
 			text-align: center;
 			margin: 0 16px;
-			/* Consistent outer gray stroke that doesn't eat into the white fill */
-			-webkit-text-stroke: 0.22em #595959;
+			/* Slightly thinner outer gray stroke */
+			-webkit-text-stroke: 0.16em #595959;
 			paint-order: stroke fill;
-			/* Crisp offset drop shadow matching the bottom-right look */
 			filter: drop-shadow(0.08em 0.1em 0px rgba(0, 0, 0, 0.28));
 		}
 
-		/* Christmas loading bar track */
+		/* Slightly bigger Christmas loading bar track */
 		#status-progress {
 			position: relative;
-			width: min(320px, 78vw);
-			height: 24px;
+			width: min(380px, 82vw);
+			height: 30px;
 			background: rgba(255, 255, 255, 0.85);
-			border: 3px solid #1f6b3a;
+			border: 3.5px solid #1f6b3a;
 			border-radius: 999px;
 			overflow: hidden;
 			box-shadow:
@@ -168,7 +167,7 @@
 
 	<script src="index.js"></script>
 	<script>
-		const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":79921760,"index.wasm":32012184},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+		const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":79922080,"index.wasm":32012184},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 		const GODOT_THREADS_ENABLED = false;
 		const engine = new Engine(GODOT_CONFIG);
 
